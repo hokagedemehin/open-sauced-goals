@@ -1,9 +1,9 @@
 [
   {
     "full_name": "callstack/repack",
-    "stargazers_count": 1948,
-    "open_issues_count": 25,
-    "forks_count": 183
+    "stargazers_count": 1949,
+    "open_issues_count": 28,
+    "forks_count": 185
   },
   {
     "full_name": "hokagedemehin/bulk-share",
@@ -20,30 +20,30 @@
   {
     "full_name": "ant-design/ant-design-mobile-rn",
     "stargazers_count": 3342,
-    "open_issues_count": 46,
+    "open_issues_count": 37,
     "forks_count": 612
   },
   {
     "full_name": "ant-design/ant-design-mobile",
-    "stargazers_count": 12128,
+    "stargazers_count": 12134,
     "open_issues_count": 231,
-    "forks_count": 2487
+    "forks_count": 2485
   },
   {
     "full_name": "sindresorhus/awesome-electron",
-    "stargazers_count": 27389,
+    "stargazers_count": 27385,
     "open_issues_count": 10,
-    "forks_count": 2078
+    "forks_count": 2079
   },
   {
     "full_name": "roninoss/create-expo-stack",
-    "stargazers_count": 2576,
+    "stargazers_count": 2575,
     "open_issues_count": 8,
-    "forks_count": 119
+    "forks_count": 120
   },
   {
     "full_name": "founded-labs/react-native-reusables",
-    "stargazers_count": 8760,
+    "stargazers_count": 8762,
     "open_issues_count": 17,
     "forks_count": 317
   },
@@ -55,9 +55,9 @@
   },
   {
     "full_name": "vitalik/django-ninja",
-    "stargazers_count": 9262,
+    "stargazers_count": 9264,
     "open_issues_count": 175,
-    "forks_count": 630
+    "forks_count": 631
   },
   {
     "full_name": "blackgirlbytes/LunaFocus",
@@ -97,15 +97,15 @@
   },
   {
     "full_name": "sudheerj/javascript-interview-questions",
-    "stargazers_count": 27686,
+    "stargazers_count": 27685,
     "open_issues_count": 22,
-    "forks_count": 7655
+    "forks_count": 7654
   },
   {
     "full_name": "react-icons/react-icons",
-    "stargazers_count": 12703,
+    "stargazers_count": 12698,
     "open_issues_count": 245,
-    "forks_count": 802
+    "forks_count": 801
   },
   {
     "full_name": "wix/react-native-navigation",
@@ -115,13 +115,13 @@
   },
   {
     "full_name": "wix/react-native-ui-lib",
-    "stargazers_count": 7151,
-    "open_issues_count": 102,
+    "stargazers_count": 7148,
+    "open_issues_count": 103,
     "forks_count": 752
   },
   {
     "full_name": "sklarsa/django-sendgrid-v5",
-    "stargazers_count": 345,
+    "stargazers_count": 344,
     "open_issues_count": 2,
     "forks_count": 58
   },
@@ -139,7 +139,7 @@
   },
   {
     "full_name": "ritz078/transform",
-    "stargazers_count": 9258,
+    "stargazers_count": 9259,
     "open_issues_count": 85,
     "forks_count": 703
   },
@@ -151,9 +151,9 @@
   },
   {
     "full_name": "lowlighter/metrics",
-    "stargazers_count": 17534,
-    "open_issues_count": 74,
-    "forks_count": 2322
+    "stargazers_count": 17544,
+    "open_issues_count": 73,
+    "forks_count": 2325
   },
   {
     "full_name": "open-sauced/app",
@@ -163,9 +163,9 @@
   },
   {
     "full_name": "typescript-cheatsheets/react",
-    "stargazers_count": 47090,
+    "stargazers_count": 47089,
     "open_issues_count": 0,
-    "forks_count": 4254
+    "forks_count": 4253
   },
   {
     "full_name": "typescript-cheatsheets/react-native",
